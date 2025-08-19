@@ -1,0 +1,38 @@
+[
+    {
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "isbn": "978-0451524935",
+        "genero": "Distop\u00eda",
+        "anio": 1949,
+        "estado": "Prestado",
+        "descripcion": "Una novela visionaria sobre un r\u00e9gimen totalitario que controla cada aspecto de la vida."
+    },
+    {
+        "titulo": "El Principito",
+        "autor": "Antoine de Saint-Exup\u00e9ry",
+        "isbn": "978-0156012195",
+        "genero": "F\u00e1bula",
+        "anio": 1943,
+        "estado": "Prestado",
+        "descripcion": "Una historia po\u00e9tica sobre la vida, el amor y la p\u00e9rdida, contada desde la perspectiva de un ni\u00f1o."
+    },
+    {
+        "titulo": "Don Quijote de la Mancha",
+        "autor": "Miguel de Cervantes",
+        "isbn": "978-8491050293",
+        "genero": "Aventura",
+        "anio": 1605,
+        "estado": "Disponible",
+        "descripcion": "Las haza\u00f1as del caballero andante Don Quijote y su fiel escudero Sancho Panza."
+    },
+    {
+        "titulo": "Harry Potter y la piedra filosofal",
+        "autor": "J.K. Rowling",
+        "isbn": "978-8478884452",
+        "genero": "Fantas\u00eda",
+        "anio": 1997,
+        "estado": "Disponible",
+        "descripcion": "El comienzo de la historia del joven mago Harry Potter en la escuela de magia Hogwarts."
+    }
+]
